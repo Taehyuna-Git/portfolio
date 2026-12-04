@@ -1,6 +1,6 @@
 window.SHINGU_MEALS = {
   "sourceUrl": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=1630",
-  "fetchedAt": "2026-12-03T21:01:23.473Z",
+  "fetchedAt": "2026-12-04T10:41:14.172Z",
   "week": {
     "start": "2026.11.30",
     "end": "2026.12.06"
