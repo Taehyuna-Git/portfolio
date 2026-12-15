@@ -1,6 +1,6 @@
 window.SHINGU_MEALS = {
   "sourceUrl": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=1630",
-  "fetchedAt": "2026-12-14T09:32:45.331Z",
+  "fetchedAt": "2026-12-15T15:28:32.341Z",
   "week": {
     "start": "2026.12.14",
     "end": "2026.12.20"
@@ -312,8 +312,8 @@ window.SHINGU_MEALS = {
                 "떡갈비&데리야끼소스",
                 "유부장국",
                 "햄계란볶음밥",
-                "야채쫄면",
-                "와플&슈가파우더",
+                "떡볶이",
+                "순대찜",
                 "배추김치"
               ]
             }
