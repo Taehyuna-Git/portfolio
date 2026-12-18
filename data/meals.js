@@ -1,6 +1,6 @@
 window.SHINGU_MEALS = {
   "sourceUrl": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=1630",
-  "fetchedAt": "2026-12-17T01:48:37.152Z",
+  "fetchedAt": "2026-12-18T00:45:24.472Z",
   "week": {
     "start": "2026.12.14",
     "end": "2026.12.20"
@@ -333,21 +333,10 @@ window.SHINGU_MEALS = {
               "name": "한식",
               "items": [
                 "제육볶음",
-                "미역국",
+                "된장국",
                 "쌀밥",
                 "탕수육강정",
-                "한식잡채",
-                "배추김치"
-              ]
-            },
-            {
-              "name": "양식",
-              "items": [
-                "순살등심돈까스",
-                "미역국",
-                "쌀밥",
-                "마제우동",
-                "상추무침",
+                "오징어젓갈",
                 "배추김치"
               ]
             }
