@@ -1,6 +1,6 @@
 window.SHINGU_MEALS = {
   "sourceUrl": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=1630",
-  "fetchedAt": "2026-12-21T00:28:57.337Z",
+  "fetchedAt": "2026-12-22T02:43:52.759Z",
   "week": {
     "start": "2026.12.21",
     "end": "2026.12.27"
@@ -164,7 +164,7 @@ window.SHINGU_MEALS = {
             {
               "name": "중식",
               "items": [
-                "마요덮밥",
+                "제육볶음",
                 "유부된장국",
                 "모듬튀김강정",
                 "비빔국수",
