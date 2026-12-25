@@ -1,6 +1,6 @@
 window.SHINGU_MEALS = {
   "sourceUrl": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=1630",
-  "fetchedAt": "2026-12-24T01:33:17.350Z",
+  "fetchedAt": "2026-12-25T01:25:58.123Z",
   "week": {
     "start": "2026.12.21",
     "end": "2026.12.27"
@@ -100,11 +100,11 @@ window.SHINGU_MEALS = {
             {
               "name": "중식",
               "items": [
-                "오징어야채볶음[뚝]",
+                "멘치까스",
                 "야채볶음밥",
                 "왕소시지&케찹",
-                "계절나물",
-                "단무지",
+                "떡볶이",
+                "오이무침",
                 "배추김치"
               ]
             },
