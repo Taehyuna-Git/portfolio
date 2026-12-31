@@ -1,6 +1,6 @@
 window.SHINGU_MEALS = {
   "sourceUrl": "https://www.shingu.ac.kr/cms/FR_CON/index.do?MENU_ID=1630",
-  "fetchedAt": "2026-12-30T01:55:27.079Z",
+  "fetchedAt": "2026-12-31T01:45:22.223Z",
   "week": {
     "start": "2026.12.28",
     "end": "2027.01.03"
@@ -72,10 +72,10 @@ window.SHINGU_MEALS = {
             {
               "name": "중식",
               "items": [
-                "떡갈비조림",
-                "돼지국밥(뚝배기)",
+                "간장떡볶이",
+                "뚝배기불고기",
                 "쌀밥",
-                "초코츄러스",
+                "순살치킨까스",
                 "계절나물",
                 "배추김치"
               ]
